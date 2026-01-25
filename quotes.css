@@ -134,3 +134,32 @@ lord-icon {
         height: 100px;
     }
 }
+
+/* Grey out future days */
+.day-link.locked {
+    opacity: 0.5;
+    pointer-events: none;
+    cursor: not-allowed;
+}
+
+/* Optional: style countdown text for locked days */
+.day-link.locked .countdown {
+    color: #ff4d6d;
+    font-weight: bold;
+}
+.day-link.locked .info .day-name {
+    color: #ff4d6d;
+}
+
+
+
+/* Locked future days */
+.day-link.locked {
+    pointer-events: none;
+    cursor: not-allowed;
+}
+
+.day-link.locked .countdown {
+    color: #ff4d6d;
+    font-weight: bold;
+}
